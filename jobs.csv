@@ -1,0 +1,6 @@
+title,description,skills,min_experience
+Machine Learning Intern,"Build and evaluate machine learning models, clean data and report results",python;pandas;scikit-learn;machine learning;sql,0
+Data Analyst,"Analyse business data, write queries and build dashboards",sql;excel;power bi;python;statistics,0
+Java Developer,"Develop backend services and REST APIs for web applications",java;spring;sql;git;rest api,1
+Web Developer,"Build responsive websites and front end features",html;css;javascript;react;git,0
+NLP Engineer,"Build text classification and information extraction systems",python;nlp;machine learning;deep learning;tensorflow,2
